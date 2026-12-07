@@ -1,4 +1,4 @@
-zzzzzzzzzzzzf# clurz
+# clurz
 
 A fast terminal UI (TUI) for real-time display color calibration, hardware saturation control, color temperature adjustment, per-channel RGB gain, and backlight brightness across **Wayland (`LilithWM` / `wlroots`)** and **X11 (`vxwm`, `dwm`, `i3`)**.
 
