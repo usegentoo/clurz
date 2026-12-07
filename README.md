@@ -1,4 +1,4 @@
-# clurz
+zzzzzzzzzzzzf# clurz
 
 A fast terminal UI (TUI) for real-time display color calibration, hardware saturation control, color temperature adjustment, per-channel RGB gain, and backlight brightness across **Wayland (`LilithWM` / `wlroots`)** and **X11 (`vxwm`, `dwm`, `i3`)**.
 
@@ -21,14 +21,14 @@ sudo pacman -S rust cargo libdrm wayland wlroots0.19 wl-gammarelay-rs xorg-xrand
 
 1. **Clone and build `clurz`:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/clurz.git
+   git clone https://github.com/usegentoo/clurz
    cd clurz
    make && sudo make install
    ```
 
 2. **Patch and install `LilithWM` for hardware DRM CTM support:**
    ```bash
-   ./scripts/patch-lilith.sh ~/lilithtest
+   ./scripts/patch-lilith.sh ~/lilith
    ```
    Log out of `LilithWM` completely and log back in so `/usr/local/bin/lilith` reloads in memory.
 
