@@ -11,17 +11,34 @@ A fast terminal UI (TUI) for real-time display color calibration, hardware satur
 - **Screen Brightness**: Direct `/sys/class/backlight/*` control on laptops and `ddcutil` VCP support for external displays.
 - **Profile Persistence**: Save profiles to `~/.config/clurz/profile.json` and auto-restore saturation on login via `~/.local/state/clurz/ctm`.
 
-## Dependencies (Arch Linux)
+## Dependencies
 
+### Debian / Ubuntu (`apt`)
 ```bash
-sudo pacman -S rust cargo libdrm wayland wlroots0.19 wl-gammarelay-rs xorg-xrandr ddcutil
+sudo apt install rustc cargo make libdrm-dev libwayland-dev libwlroots-dev gammastep x11-xserver-utils ddcutil
+```
+
+### Gentoo (`emerge`)
+```bash
+sudo emerge -av dev-lang/rust dev-build/make x11-libs/libdrm dev-libs/wayland gui-libs/wlroots gui-apps/wl-gammarelay-rs x11-apps/xrandr app-misc/ddcutil
+```
+
+### Nix / NixOS (`nix-shell`)
+```bash
+nix-shell -p rustc cargo gnumake libdrm wayland wlroots wl-gammarelay-rs xorg.xrandr ddcutil
+```
+
+### Arch Linux (`pacman`)
+```bash
+sudo pacman -S rust cargo make libdrm wayland wlroots0.19 wl-gammarelay-rs xorg-xrandr ddcutil
 ```
 
 ## Download & Installation
 
+### Build from Source with `make` (Debian, Gentoo, Nix, Arch)
 1. **Clone and build `clurz`:**
    ```bash
-   git clone https://github.com/usegentoo/clurz
+   git clone [https://github.com/usegentoo/clurz](https://github.com/usegentoo/clurz)
    cd clurz
    make && sudo make install
    ```
@@ -36,6 +53,11 @@ sudo pacman -S rust cargo libdrm wayland wlroots0.19 wl-gammarelay-rs xorg-xrand
    ```bash
    clurz --check
    ```
+
+### Nix (`nix profile`)
+```bash
+nix profile install github:usegentoo/clurz
+```
 
 ## Controls
 
