@@ -38,7 +38,7 @@ sudo pacman -S rust cargo make libdrm wayland wlroots0.19 wl-gammarelay-rs xorg-
 ### Build from Source with `make` (Debian, Gentoo, Nix, Arch)
 1. **Clone and build `clurz`:**
    ```bash
-   git clone [https://github.com/usegentoo/clurz](https://github.com/usegentoo/clurz)
+   git clone https://github.com/usegentoo/clurz
    cd clurz
    make && sudo make install
    ```
